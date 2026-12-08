@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CanvasScheduler.App/CanvasScheduler.App.csproj" />
+  <Project Path="CanvasScheduler.Lib/CanvasScheduler.Lib.csproj" />
+  <Project Path="CanvasScheduler.Tests/CanvasScheduler.Tests.csproj" />
+</Solution>
