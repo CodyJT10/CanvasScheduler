@@ -1,4 +1,4 @@
-﻿using CanvasScheduler.Lib;
+﻿using CanvasScheduler.Lib; //setx CANVAS_FEED_URL "https://snow.instructure.com/feeds/calendars/user_hPNrkyKAeKRfQABehKkYqINRE9BNcjbKbgrHin4v.ics"
 
 Console.WriteLine("=== Canvas Scheduler ===");
 
